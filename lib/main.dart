@@ -108,7 +108,7 @@ class _BookingPageState extends State<BookingPage> {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
-                seats(11), seats(12)
+                seats(13), seats(14)
               ],
             ),
             Text('Selected Seats : ${selectedSeats.length}'),
